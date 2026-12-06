@@ -13,6 +13,7 @@ export default ({ config }: ConfigContext): ExpoConfig => {
     plugins: [
       ...(config.plugins || []),
       'expo-image',
+      'react-native-webview',
       ['expo-splash-screen', {
         backgroundColor: '#F8F7F2',
         image: './assets/icon.png',
